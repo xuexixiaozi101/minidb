@@ -1,0 +1,18 @@
+# Local resume / interview notes
+RESUME_SUMMARY.md
+
+# Runtime data & storage files
+data/
+data-*/
+*.db
+*.wal
+*.log
+
+# Compiled binaries
+/mini-db
+/minidbctl
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
